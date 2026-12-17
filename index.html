@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ru" class="so-dark so-font-inter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="color-scheme" content="dark">
+<title>Алексей Хардиков - Портфолио научной и деловой визуализации</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="fonts.css">
+<style>
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background-color:var(--so-bg);
+    color:var(--so-ink);
+    font:400 17px/var(--so-lh-text) var(--so-text);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    background-image:
+      linear-gradient(var(--so-grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--so-grid-line) 1px, transparent 1px);
+    background-size:40px 40px;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:52px 24px 68px}
+
+  .fx{position:relative;isolation:isolate}
+  .fx:before{
+    content:"";position:absolute;inset:-6px -14px;z-index:-1;border-radius:22px;
+    background:var(--so-mask);filter:blur(8px);
+  }
+
+  .kick{
+    margin:0 0 14px;
+    font:var(--so-kick-weight) 14px/1 var(--so-text);
+    letter-spacing:var(--so-kick-track);
+    text-transform:uppercase;
+    color:var(--so-acc);
+    width:fit-content;
+  }
+  h1{
+    margin:0 0 14px;
+    font:700 var(--so-size-h1)/var(--so-lh-h1) var(--so-disp);
+    letter-spacing:var(--so-track);
+    max-width:100%;
+  }
+  .lead{
+    margin:0;
+    max-width:64ch;
+    font-size:18px;
+    line-height:1.55;
+    color:var(--so-muted);
+  }
+  header{margin-bottom:44px}
+
+  .grid{display:flex;flex-direction:column;gap:28px}
+
+  .case{
+    background:var(--so-surf);
+    border:1px solid var(--so-cardline);
+    border-radius:var(--so-radius-card);
+    box-shadow:var(--so-lift);
+    overflow:hidden;
+  }
+  .player-wrap{
+    position:relative;
+    background:#030408;
+    border-bottom:1px solid var(--so-line);
+    aspect-ratio:16 / 9;
+  }
+  video{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    background:#030408;
+  }
+  .case-body{padding:22px 24px 24px}
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:8px 12px;
+    margin-bottom:10px;
+  }
+  .pill{
+    display:inline-block;
+    padding:4px 11px;
+    border-radius:var(--so-radius-pill);
+    background:var(--so-chip);
+    color:var(--so-ink);
+    font-weight:700;
+    font-size:13px;
+    line-height:1.3;
+  }
+  .pill.acc{
+    background:var(--so-acc-chip);
+    color:var(--so-tint-ink);
+  }
+  .dur{
+    font-size:14px;
+    color:var(--so-muted);
+  }
+  .case h2{
+    margin:0 0 10px;
+    font:700 22px/1.28 var(--so-disp);
+    letter-spacing:-0.015em;
+    color:var(--so-ink);
+  }
+  .case p{
+    margin:0 0 10px;
+    font-size:16px;
+    line-height:1.52;
+    color:var(--so-muted);
+  }
+  .case p strong{color:var(--so-ink);font-weight:700}
+  .note{
+    margin-top:12px;
+    padding:10px 14px;
+    border-radius:12px;
+    background:var(--so-acc2-chip);
+    color:var(--so-acc2-text);
+    font-size:14px;
+    line-height:1.45;
+  }
+  .actions{
+    margin-top:14px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+  .yt-link{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    padding:7px 14px;
+    border-radius:var(--so-radius-pill);
+    border:1px solid var(--so-line);
+    color:var(--so-ink);
+    text-decoration:none;
+    font-size:14px;
+    font-weight:700;
+    transition:border-color .15s, color .15s;
+  }
+  .yt-link:hover{border-color:var(--so-acc);color:var(--so-acc)}
+
+  footer{
+    margin-top:52px;
+    padding-top:24px;
+    border-top:1px solid var(--so-line);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px 24px;
+  }
+  .who{font-weight:700;font-size:17px;color:var(--so-ink)}
+  .sub-foot{font-size:14px;color:var(--so-muted);margin-top:2px}
+  .links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px}
+  .links a{
+    color:var(--so-acc);
+    text-decoration:none;
+    font-weight:700;
+    border-bottom:1px solid transparent;
+  }
+  .links a:hover{border-bottom-color:var(--so-acc)}
+
+  @media(max-width:640px){
+    .wrap{padding:32px 16px 48px}
+    header{margin-bottom:32px}
+    h1{font-size:32px}
+    .lead{font-size:16px}
+    .case-body{padding:18px 16px 20px}
+    .case h2{font-size:19px}
+    .case p{font-size:15px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kick fx">Портфолио · Научная и деловая визуализация</p>
+  <h1 class="fx">Алексей Хардиков</h1>
+  <p class="lead fx">Примеры короткой моушн-графики и визуализации данных, собранных в коде с управляемым таймлайном: от разбора клинических исследований и механизмов действия до образовательных форматов для команд.</p>
+</header>
+
+<main class="grid">
+
+  <article class="case">
+    <div class="player-wrap">
+      <video controls preload="metadata" playsinline poster="assets/liu-data-viz.jpg">
+        <source src="assets/liu-data-viz.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="case-body">
+      <div class="meta-row">
+        <span class="pill acc">Клинические данные</span>
+        <span class="pill">Data-viz</span>
+        <span class="dur">46 с · 720p</span>
+      </div>
+      <h2>«Световой разрез»: разбор рандомизированного исследования (Liu et al., NEJM 2022)</h2>
+      <p><strong>Задача:</strong> перевести результаты 12-месячного клинического исследования в короткую наглядную схему для врачебной и экспертной аудитории без потери методологической точности.</p>
+      <p><strong>Решение:</strong> удержание единого масштаба осей, пошаговое сравнение двух групп и явная визуализация 95% доверительного интервала, пересекающего ноль («статистически незначимо» не означает «не работает»).</p>
+      <!-- <div class="actions"><a class="yt-link" href="YOUTUBE_URL" target="_blank" rel="noopener">Открыть на YouTube</a></div> -->
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="player-wrap">
+      <video controls preload="metadata" playsinline poster="assets/il5-moa.jpg">
+        <source src="assets/il5-moa.mp4" type="video/mp4">
+        <track kind="subtitles" srclang="ru" label="Русский" src="assets/il5-moa.vtt" default>
+      </video>
+    </div>
+    <div class="case-body">
+      <div class="meta-row">
+        <span class="pill acc">Механизм действия (MoA)</span>
+        <span class="pill">Озвучка + субтитры</span>
+        <span class="dur">95 с · 720p</span>
+      </div>
+      <h2>«ИЛ-5: лиганд или рецептор» - сравнение двух молекулярных подходов</h2>
+      <p><strong>Задача:</strong> наглядно показать разницу между нейтрализацией растворимого цитокина интерлейкина-5 и блокадой альфа-цепи его рецептора на мембране эозинофила, включая роль модифицированного Fc-фрагмента и NK-клеток.</p>
+      <p><strong>Решение:</strong> оптическая метафора микроскопа, 2.5D-молекулярные схемы и синхронизированная голосовая дорожка с паузами на чтение ключевых выносок.</p>
+      <div class="note">Учебная визуализация по открытым научным публикациям: без упоминания торговых наименований, брендов и клинических сравнений.</div>
+      <!-- <div class="actions"><a class="yt-link" href="YOUTUBE_URL" target="_blank" rel="noopener">Открыть на YouTube</a></div> -->
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="player-wrap">
+      <video controls preload="metadata" playsinline poster="assets/three-worlds.jpg">
+        <source src="assets/three-worlds.mp4" type="video/mp4">
+        <track kind="subtitles" srclang="ru" label="Русский" src="assets/three-worlds.vtt" default>
+      </video>
+    </div>
+    <div class="case-body">
+      <div class="meta-row">
+        <span class="pill acc">3D в браузере</span>
+        <span class="pill">Озвучка + субтитры</span>
+        <span class="dur">62 с · 720p</span>
+      </div>
+      <h2>«Один приём - три мира»: 3D-визуализация процессов</h2>
+      <p><strong>Задача:</strong> продемонстрировать, как единая управляемая 3D-механика в браузере адаптируется под разные задачи - от продуктовой и деловой аналитики до нейтральной учебной схемы фармакокинетики.</p>
+      <p><strong>Решение:</strong> шесть последовательных сцен с единым световым решением, локальной 3D-сценой без внешних зависимостей и быстрой заменой данных в коде.</p>
+      <!-- <div class="actions"><a class="yt-link" href="YOUTUBE_URL" target="_blank" rel="noopener">Открыть на YouTube</a></div> -->
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="player-wrap">
+      <video controls preload="metadata" playsinline poster="assets/ai-patterns.jpg">
+        <source src="assets/ai-patterns.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="case-body">
+      <div class="meta-row">
+        <span class="pill acc">Управление изменениями</span>
+        <span class="pill">Доклад</span>
+        <span class="dur">40 с · 720p</span>
+      </div>
+      <h2>«Четыре способа сказать нет» - барьеры при внедрении ИИ в команде</h2>
+      <p><strong>Задача:</strong> собрать короткий открывающий ролик для отраслевого выступления, чтобы за 40 секунд задать рамку четырёх типовых реакций сотрудников на новые цифровые инструменты.</p>
+      <p><strong>Решение:</strong> минималистичная инфографика с жёстким ритмом «прочитал тезис - увидел поведение - пауза» для комфортного восприятия с экрана на конференции.</p>
+      <!-- <div class="actions"><a class="yt-link" href="YOUTUBE_URL" target="_blank" rel="noopener">Открыть на YouTube</a></div> -->
+    </div>
+  </article>
+
+</main>
+
+<footer>
+  <div>
+    <div class="who">Алексей Хардиков</div>
+    <div class="sub-foot">Доступ по прямой ссылке</div>
+  </div>
+  <div class="links">
+    <a href="mailto:khardikov.alex@gmail.com">khardikov.alex@gmail.com</a>
+    <a href="https://t.me/dr_khard" target="_blank" rel="noopener">@dr_khard</a>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
